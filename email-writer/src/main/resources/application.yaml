@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: email-writer
+
+nebius:
+  model: ${MODEL_NAME}
+  api:
+    key: ${NEBIUS_API_KEY}
+    url: ${NEBIUS_TOKEN_FACTORY_URL}
